@@ -1,0 +1,611 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		83281A722C59D40100E5C231 /* DrawingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83281A712C59D40100E5C231 /* DrawingView.swift */; };
+		83B3D9232C58AE5300CBAB96 /* GuessTheDoodleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D9222C58AE5300CBAB96 /* GuessTheDoodleApp.swift */; };
+		83B3D9252C58AE5300CBAB96 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D9242C58AE5300CBAB96 /* ContentView.swift */; };
+		83B3D9272C58AE5400CBAB96 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 83B3D9262C58AE5400CBAB96 /* Assets.xcassets */; };
+		83B3D92A2C58AE5400CBAB96 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 83B3D9292C58AE5400CBAB96 /* Preview Assets.xcassets */; };
+		83B3D9342C58AE5400CBAB96 /* GuessTheDoodleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D9332C58AE5400CBAB96 /* GuessTheDoodleTests.swift */; };
+		83B3D93E2C58AE5400CBAB96 /* GuessTheDoodleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D93D2C58AE5400CBAB96 /* GuessTheDoodleUITests.swift */; };
+		83B3D9402C58AE5400CBAB96 /* GuessTheDoodleUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D93F2C58AE5400CBAB96 /* GuessTheDoodleUITestsLaunchTests.swift */; };
+		83B3D94D2C58AF3E00CBAB96 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D94C2C58AF3D00CBAB96 /* MenuView.swift */; };
+		83B3D94F2C58AF6000CBAB96 /* MatchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D94E2C58AF6000CBAB96 /* MatchManager.swift */; };
+		83B3D9512C58AF8100CBAB96 /* Misc.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D9502C58AF8100CBAB96 /* Misc.swift */; };
+		83B3D9532C58C31200CBAB96 /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D9522C58C31200CBAB96 /* GameOverView.swift */; };
+		83B3D9552C58C82A00CBAB96 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B3D9542C58C82A00CBAB96 /* GameView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		83B3D9302C58AE5400CBAB96 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83B3D9172C58AE5200CBAB96 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83B3D91E2C58AE5200CBAB96;
+			remoteInfo = GuessTheDoodle;
+		};
+		83B3D93A2C58AE5400CBAB96 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83B3D9172C58AE5200CBAB96 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83B3D91E2C58AE5200CBAB96;
+			remoteInfo = GuessTheDoodle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		83281A712C59D40100E5C231 /* DrawingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingView.swift; sourceTree = "<group>"; };
+		83B3D91F2C58AE5300CBAB96 /* GuessTheDoodle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GuessTheDoodle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83B3D9222C58AE5300CBAB96 /* GuessTheDoodleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessTheDoodleApp.swift; sourceTree = "<group>"; };
+		83B3D9242C58AE5300CBAB96 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		83B3D9262C58AE5400CBAB96 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		83B3D9292C58AE5400CBAB96 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		83B3D92F2C58AE5400CBAB96 /* GuessTheDoodleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GuessTheDoodleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		83B3D9332C58AE5400CBAB96 /* GuessTheDoodleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessTheDoodleTests.swift; sourceTree = "<group>"; };
+		83B3D9392C58AE5400CBAB96 /* GuessTheDoodleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GuessTheDoodleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		83B3D93D2C58AE5400CBAB96 /* GuessTheDoodleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessTheDoodleUITests.swift; sourceTree = "<group>"; };
+		83B3D93F2C58AE5400CBAB96 /* GuessTheDoodleUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessTheDoodleUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		83B3D94C2C58AF3D00CBAB96 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		83B3D94E2C58AF6000CBAB96 /* MatchManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchManager.swift; sourceTree = "<group>"; };
+		83B3D9502C58AF8100CBAB96 /* Misc.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Misc.swift; sourceTree = "<group>"; };
+		83B3D9522C58C31200CBAB96 /* GameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOverView.swift; sourceTree = "<group>"; };
+		83B3D9542C58C82A00CBAB96 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		83B3D91C2C58AE5200CBAB96 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B3D92C2C58AE5400CBAB96 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B3D9362C58AE5400CBAB96 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		83B3D9162C58AE5200CBAB96 = {
+			isa = PBXGroup;
+			children = (
+				83B3D9212C58AE5300CBAB96 /* GuessTheDoodle */,
+				83B3D9322C58AE5400CBAB96 /* GuessTheDoodleTests */,
+				83B3D93C2C58AE5400CBAB96 /* GuessTheDoodleUITests */,
+				83B3D9202C58AE5300CBAB96 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		83B3D9202C58AE5300CBAB96 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83B3D91F2C58AE5300CBAB96 /* GuessTheDoodle.app */,
+				83B3D92F2C58AE5400CBAB96 /* GuessTheDoodleTests.xctest */,
+				83B3D9392C58AE5400CBAB96 /* GuessTheDoodleUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83B3D9212C58AE5300CBAB96 /* GuessTheDoodle */ = {
+			isa = PBXGroup;
+			children = (
+				83B3D9222C58AE5300CBAB96 /* GuessTheDoodleApp.swift */,
+				83B3D9242C58AE5300CBAB96 /* ContentView.swift */,
+				83B3D94C2C58AF3D00CBAB96 /* MenuView.swift */,
+				83B3D9522C58C31200CBAB96 /* GameOverView.swift */,
+				83B3D9542C58C82A00CBAB96 /* GameView.swift */,
+				83281A712C59D40100E5C231 /* DrawingView.swift */,
+				83B3D94E2C58AF6000CBAB96 /* MatchManager.swift */,
+				83B3D9502C58AF8100CBAB96 /* Misc.swift */,
+				83B3D9262C58AE5400CBAB96 /* Assets.xcassets */,
+				83B3D9282C58AE5400CBAB96 /* Preview Content */,
+			);
+			path = GuessTheDoodle;
+			sourceTree = "<group>";
+		};
+		83B3D9282C58AE5400CBAB96 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				83B3D9292C58AE5400CBAB96 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		83B3D9322C58AE5400CBAB96 /* GuessTheDoodleTests */ = {
+			isa = PBXGroup;
+			children = (
+				83B3D9332C58AE5400CBAB96 /* GuessTheDoodleTests.swift */,
+			);
+			path = GuessTheDoodleTests;
+			sourceTree = "<group>";
+		};
+		83B3D93C2C58AE5400CBAB96 /* GuessTheDoodleUITests */ = {
+			isa = PBXGroup;
+			children = (
+				83B3D93D2C58AE5400CBAB96 /* GuessTheDoodleUITests.swift */,
+				83B3D93F2C58AE5400CBAB96 /* GuessTheDoodleUITestsLaunchTests.swift */,
+			);
+			path = GuessTheDoodleUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		83B3D91E2C58AE5200CBAB96 /* GuessTheDoodle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83B3D9432C58AE5400CBAB96 /* Build configuration list for PBXNativeTarget "GuessTheDoodle" */;
+			buildPhases = (
+				83B3D91B2C58AE5200CBAB96 /* Sources */,
+				83B3D91C2C58AE5200CBAB96 /* Frameworks */,
+				83B3D91D2C58AE5200CBAB96 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuessTheDoodle;
+			productName = GuessTheDoodle;
+			productReference = 83B3D91F2C58AE5300CBAB96 /* GuessTheDoodle.app */;
+			productType = "com.apple.product-type.application";
+		};
+		83B3D92E2C58AE5400CBAB96 /* GuessTheDoodleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83B3D9462C58AE5400CBAB96 /* Build configuration list for PBXNativeTarget "GuessTheDoodleTests" */;
+			buildPhases = (
+				83B3D92B2C58AE5400CBAB96 /* Sources */,
+				83B3D92C2C58AE5400CBAB96 /* Frameworks */,
+				83B3D92D2C58AE5400CBAB96 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83B3D9312C58AE5400CBAB96 /* PBXTargetDependency */,
+			);
+			name = GuessTheDoodleTests;
+			productName = GuessTheDoodleTests;
+			productReference = 83B3D92F2C58AE5400CBAB96 /* GuessTheDoodleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		83B3D9382C58AE5400CBAB96 /* GuessTheDoodleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83B3D9492C58AE5400CBAB96 /* Build configuration list for PBXNativeTarget "GuessTheDoodleUITests" */;
+			buildPhases = (
+				83B3D9352C58AE5400CBAB96 /* Sources */,
+				83B3D9362C58AE5400CBAB96 /* Frameworks */,
+				83B3D9372C58AE5400CBAB96 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83B3D93B2C58AE5400CBAB96 /* PBXTargetDependency */,
+			);
+			name = GuessTheDoodleUITests;
+			productName = GuessTheDoodleUITests;
+			productReference = 83B3D9392C58AE5400CBAB96 /* GuessTheDoodleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83B3D9172C58AE5200CBAB96 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					83B3D91E2C58AE5200CBAB96 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					83B3D92E2C58AE5400CBAB96 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 83B3D91E2C58AE5200CBAB96;
+					};
+					83B3D9382C58AE5400CBAB96 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 83B3D91E2C58AE5200CBAB96;
+					};
+				};
+			};
+			buildConfigurationList = 83B3D91A2C58AE5200CBAB96 /* Build configuration list for PBXProject "GuessTheDoodle" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83B3D9162C58AE5200CBAB96;
+			productRefGroup = 83B3D9202C58AE5300CBAB96 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				83B3D91E2C58AE5200CBAB96 /* GuessTheDoodle */,
+				83B3D92E2C58AE5400CBAB96 /* GuessTheDoodleTests */,
+				83B3D9382C58AE5400CBAB96 /* GuessTheDoodleUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		83B3D91D2C58AE5200CBAB96 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83B3D92A2C58AE5400CBAB96 /* Preview Assets.xcassets in Resources */,
+				83B3D9272C58AE5400CBAB96 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B3D92D2C58AE5400CBAB96 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B3D9372C58AE5400CBAB96 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		83B3D91B2C58AE5200CBAB96 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83B3D9252C58AE5300CBAB96 /* ContentView.swift in Sources */,
+				83B3D94F2C58AF6000CBAB96 /* MatchManager.swift in Sources */,
+				83B3D94D2C58AF3E00CBAB96 /* MenuView.swift in Sources */,
+				83281A722C59D40100E5C231 /* DrawingView.swift in Sources */,
+				83B3D9512C58AF8100CBAB96 /* Misc.swift in Sources */,
+				83B3D9532C58C31200CBAB96 /* GameOverView.swift in Sources */,
+				83B3D9232C58AE5300CBAB96 /* GuessTheDoodleApp.swift in Sources */,
+				83B3D9552C58C82A00CBAB96 /* GameView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B3D92B2C58AE5400CBAB96 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83B3D9342C58AE5400CBAB96 /* GuessTheDoodleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83B3D9352C58AE5400CBAB96 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83B3D93E2C58AE5400CBAB96 /* GuessTheDoodleUITests.swift in Sources */,
+				83B3D9402C58AE5400CBAB96 /* GuessTheDoodleUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		83B3D9312C58AE5400CBAB96 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83B3D91E2C58AE5200CBAB96 /* GuessTheDoodle */;
+			targetProxy = 83B3D9302C58AE5400CBAB96 /* PBXContainerItemProxy */;
+		};
+		83B3D93B2C58AE5400CBAB96 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83B3D91E2C58AE5200CBAB96 /* GuessTheDoodle */;
+			targetProxy = 83B3D93A2C58AE5400CBAB96 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		83B3D9412C58AE5400CBAB96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		83B3D9422C58AE5400CBAB96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		83B3D9442C58AE5400CBAB96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GuessTheDoodle/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = no.GuessTheDoodle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		83B3D9452C58AE5400CBAB96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GuessTheDoodle/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = no.GuessTheDoodle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		83B3D9472C58AE5400CBAB96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = no.GuessTheDoodleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GuessTheDoodle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GuessTheDoodle";
+			};
+			name = Debug;
+		};
+		83B3D9482C58AE5400CBAB96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = no.GuessTheDoodleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GuessTheDoodle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GuessTheDoodle";
+			};
+			name = Release;
+		};
+		83B3D94A2C58AE5400CBAB96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = no.GuessTheDoodleUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GuessTheDoodle;
+			};
+			name = Debug;
+		};
+		83B3D94B2C58AE5400CBAB96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = no.GuessTheDoodleUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GuessTheDoodle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		83B3D91A2C58AE5200CBAB96 /* Build configuration list for PBXProject "GuessTheDoodle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83B3D9412C58AE5400CBAB96 /* Debug */,
+				83B3D9422C58AE5400CBAB96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83B3D9432C58AE5400CBAB96 /* Build configuration list for PBXNativeTarget "GuessTheDoodle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83B3D9442C58AE5400CBAB96 /* Debug */,
+				83B3D9452C58AE5400CBAB96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83B3D9462C58AE5400CBAB96 /* Build configuration list for PBXNativeTarget "GuessTheDoodleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83B3D9472C58AE5400CBAB96 /* Debug */,
+				83B3D9482C58AE5400CBAB96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83B3D9492C58AE5400CBAB96 /* Build configuration list for PBXNativeTarget "GuessTheDoodleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83B3D94A2C58AE5400CBAB96 /* Debug */,
+				83B3D94B2C58AE5400CBAB96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83B3D9172C58AE5200CBAB96 /* Project object */;
+}

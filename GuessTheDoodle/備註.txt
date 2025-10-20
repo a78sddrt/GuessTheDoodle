@@ -1,0 +1,3 @@
+參考：https://www.youtube.com/watch?v=d-5CO_3pxpQ
+
+需要加入Apple Developer Project才能使用GameKit 做多人連線遊戲。
